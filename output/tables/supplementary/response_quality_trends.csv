@@ -1,0 +1,9 @@
+source,measure,n_obs,n_participants,slope_per_week,ci_low,ci_high,p_value,singular
+Evening only,Within-week SD of pain rating (0-10),1863,190,-0.0257,-0.0336,-0.0178,3.07e-9,FALSE
+Evening only,Within-week mean pain rating (0-10),1863,190,-0.0064,-0.0246,0.0118,0.493,FALSE
+Evening only,Consecutive-identical ratings (%),1863,190,0.4403,0.1849,0.6957,9.53e-4,FALSE
+Evening only,Distinct values used (n_ratings adj.),1863,190,-0.0182,-0.0305,-0.0059,0.00437,FALSE
+All check-in types,Within-week SD of pain rating (0-10),2268,210,-0.0262,-0.0329,-0.0195,3.5e-12,FALSE
+All check-in types,Within-week mean pain rating (0-10),2268,210,-0.0173,-0.0325,-0.002,0.0285,FALSE
+All check-in types,Consecutive-identical ratings (%),2268,210,0.3961,0.1717,0.6205,7.04e-4,FALSE
+All check-in types,Distinct values used (n_ratings adj.),2268,210,-0.0168,-0.0448,0.0112,0.242,FALSE

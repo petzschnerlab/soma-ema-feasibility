@@ -1,0 +1,13 @@
+Analysis,N,Events (%),"Median survival, days (95% CI)","Retention at day 122, % (95% CI)",Log-rank p
+Primary (14-day threshold),NA,,,,
+Overall,214,108 (50.5%),104 (85–NA),49.5 (43.3–56.7),—
+Healthy,41,13 (31.7%),Not reached,68.3 (55.4–84.1),0.008
+Pain,173,95 (54.9%),90 (72–NA),45.1 (38.2–53.1),—
+By check-in type (14-day threshold),NA,,,,
+Evening,214,121 (56.5%),83 (65–NA),43.5 (37.3–50.6),0.010
+Momentary,214,163 (76.2%),46 (36–65),23.8 (18.8–30.3),0.955
+Voluntary,214,179 (83.6%),20 (13–26),16.4 (12.1–22.1),0.776
+Sensitivity (threshold variation),NA,,,,
+7-day threshold,214,133 (62.1%),77 (58–100),37.9 (31.9–44.9),0.024
+14-day threshold,214,108 (50.5%),104 (85–NA),49.5 (43.3–56.7),0.008
+28-day threshold,214,92 (43.0%),Not reached,57.0 (50.7–64.0),0.005

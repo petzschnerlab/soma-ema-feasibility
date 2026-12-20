@@ -1,0 +1,13 @@
+Block,Specification,Outcome,N,N train,N test,Events (test),CV AUC (median),CV AUC IQR,Test AUC,Test AUC 95% CI,CI includes chance
+Primary,Baseline + week-1 (published),Disengagement (first >=14-day gap),192,153,39,18,0.696,0.600-0.786,0.569,0.371-0.753,Yes
+Primary,Baseline surveys only,Disengagement (first >=14-day gap),192,153,39,18,0.607,0.500-0.736,0.638,0.463-0.820,Yes
+Landmark: any gap in window,Baseline + week-1 (days 1-7),any gap in window,192,153,39,87,0.667,,0.706,0.527-0.871,No
+Landmark: any gap in window,Baseline + days 1-14,any gap in window,192,153,39,87,0.726,,0.646,0.457-0.812,Yes
+Landmark: any gap in window,Baseline only,any gap in window,192,153,39,87,0.625,,0.616,0.431-0.791,Yes
+Landmark: onset > day 14 (concurrent coded 0),Baseline + week-1 (days 1-7),onset > day 14 (concurrent coded 0),192,152,40,71,0.625,,0.389,0.212-0.581,Yes
+Landmark: onset > day 14 (concurrent coded 0),Baseline + days 1-14,onset > day 14 (concurrent coded 0),192,152,40,71,0.600,,0.392,0.209-0.581,Yes
+Landmark: onset > day 14 (concurrent coded 0),Baseline only,onset > day 14 (concurrent coded 0),192,152,40,71,0.586,,0.408,0.226-0.590,Yes
+Landmark: onset > day 14 (concurrent excluded),Baseline + week-1 (days 1-7),onset > day 14 (concurrent excluded),176,140,36,71,0.686,,0.406,0.220-0.614,Yes
+Landmark: onset > day 14 (concurrent excluded),Baseline + days 1-14,onset > day 14 (concurrent excluded),176,140,36,71,0.696,,0.517,0.319-0.721,Yes
+Landmark: onset > day 14 (concurrent excluded),Baseline only,onset > day 14 (concurrent excluded),176,140,36,71,0.575,,0.635,0.454-0.812,Yes
+"Secondary analysis (continuous outcome, temporal coverage): R2 = 0.164; RMSE model = 0.263 vs null = 0.288; N train = 153, N test = 39",,,,,,,,,,,

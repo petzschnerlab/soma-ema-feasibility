@@ -1,0 +1,32 @@
+characteristic,value
+Engagement,
+"Check-ins per user (median, IQR)",111.0 (33.5–189.8)
+"Check-ins per user (mean, SD)",125.7 (104.2)
+"Active days per user (median, IQR) (max=122 days)",74.0 (24.0–107.0)
+"Check-ins per active day (median, IQR)",1.6 (1.3–2.0)
+"Temporal coverage (median, IQR)",0.6 (0.2–0.9)
+"Median inter-CI interval, hours (median, IQR)",16.7 (11.3–23.3)
+% Evening (median),41.0
+% Momentary (median),24.2
+% Voluntary (median),26.9
+"Study span, days (median, IQR)",111.0 (44.8–121.0)
+"Engagement tier: High (≥75%), n (%)",84 (39.3%)
+"Engagement tier: Moderate (25–74%), n (%)",69 (32.2%)
+"Engagement tier: Low (<25%), n (%)",61 (28.5%)
+Compliance,
+"Evening compliance, % (median, IQR)",41.0 (10.0–71.9)
+"Momentary compliance, % (median, IQR)",14.8 (1.6–42.4)
+"Composite compliance, % (median, IQR)",30.5 (8.2–54.4)
+"Any-prompt compliance, % (median, IQR)",50.0 (15.0–82.0)
+"Compliance tier – any-prompt: High (≥75%), n (%)",69 (32.2%)
+"Compliance tier – any-prompt: Moderate (25–74%), n (%)",69 (32.2%)
+"Compliance tier – any-prompt: Low (<25%), n (%)",76 (35.5%)
+"Compliance tier – composite: High (≥75%), n (%)",20 (9.3%)
+"Compliance tier – composite: Moderate (25–74%), n (%)",96 (44.9%)
+"Compliance tier – composite: Low (<25%), n (%)",98 (45.8%)
+"Compliance tier – Evening: High (≥75%), n (%)",49 (22.9%)
+"Compliance tier – Evening: Moderate (25–74%), n (%)",77 (36.0%)
+"Compliance tier – Evening: Low (<25%), n (%)",88 (41.1%)
+"Compliance tier – Momentary: High (≥75%), n (%)",9 (4.2%)
+"Compliance tier – Momentary: Moderate (25–74%), n (%)",75 (35.0%)
+"Compliance tier – Momentary: Low (<25%), n (%)",130 (60.7%)

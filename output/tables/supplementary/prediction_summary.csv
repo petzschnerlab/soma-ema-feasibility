@@ -1,0 +1,21 @@
+metric,value
+N_total,192
+N_train,153
+N_test,39
+CV_method,Repeated K-fold
+CV_folds,10
+CV_repeats,10
+CV_AUC_median,0.696
+CV_AUC_IQR_lower,0.6
+CV_AUC_IQR_upper,0.786
+Test_AUC,0.569
+Test_AUC_CI_lower,0.371
+Test_AUC_CI_upper,0.753
+Best_alpha,0.25
+N_predictors,9
+N_stable_predictors,4
+Secondary_R2,0.164
+Secondary_RMSE_model,0.263
+Secondary_RMSE_null,0.288
+Secondary_N_train,153
+Secondary_N_test,39

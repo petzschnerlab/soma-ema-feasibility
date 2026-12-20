@@ -1,0 +1,6 @@
+outcome,spec,n_obs,n_participants,log_odds_per_week,se,ci_low,ci_high,odds_ratio,p_value,z_value
+Evening compliance,Binomial GLMM,1938,189,-0.0636,0.0127,-0.0885,-0.0387,0.938,5.84e-7,-4.997
+Momentary compliance,Binomial GLMM,1938,189,-0.0213,0.0167,-0.054,0.0114,0.979,0.202,-1.277
+Any-prompt compliance,Binomial GLMM,1938,189,-0.0329,0.015,-0.0623,-0.0035,0.968,0.0281,-2.195
+Same-day conjunction,Binomial GLMM,1938,189,-0.0735,0.0183,-0.1093,-0.0376,0.929,5.86e-5,-4.018
+Composite compliance,Binomial GLMM,1938,189,-0.0309,0.01,-0.0505,-0.0113,0.97,0.00194,-3.099

@@ -1,0 +1,3 @@
+outcome,n,age_median,age_iqr_lo,age_iqr_hi,pain_intensity_median,pi_iqr_lo,pi_iqr_hi,pcs_median,pcs_iqr_lo,pcs_iqr_hi,w1_days_median,w1d_iqr_lo,w1d_iqr_hi,w1_checkins_median,w1ci_iqr_lo,w1ci_iqr_hi
+Retained,105,51,35,61,5,1,7,17,6,26,7,6,7,11,8,13
+Disengaged,87,43,29,53.5,6,4,7,21,12,33,6,5,7,8,6,11.5

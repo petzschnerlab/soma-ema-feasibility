@@ -1,0 +1,10 @@
+group,checkin_type,n_obs,n_participants,mean,sd,median,q25,q75
+Overall,Evening,11154,208,3.77,2.83,3.93,0.83,6.24
+Overall,Momentary,9053,173,4.02,2.64,4.21,1.68,6.21
+Overall,Voluntary,6634,205,3.71,2.74,3.77,1.03,6.09
+Healthy,Evening,2674,40,0.39,1.1,0,0,0
+Healthy,Momentary,1258,34,0.4,1.06,0,0,0
+Healthy,Voluntary,1304,38,0.26,0.83,0,0,0
+Pain,Evening,8480,168,4.84,2.33,5.25,3.11,6.63
+Pain,Momentary,7795,139,4.6,2.34,4.79,2.85,6.44
+Pain,Voluntary,5330,167,4.56,2.36,4.62,2.66,6.44

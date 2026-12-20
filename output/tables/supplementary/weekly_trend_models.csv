@@ -1,0 +1,21 @@
+outcome,definition,model,n_obs,n_participants,slope_pp_per_week,ci_low,ci_high,p_value,se,t_value,df,pct_person_slopes_negative,excludes_ono_2.3,singular,group_main_pp,group_ci_low,group_ci_high,group_p,interaction_pp_wk,inter_ci_low,inter_ci_high,interaction_p,healthy_t,healthy_df,healthy_se,pain_t,pain_df,pain_se,inter_t,inter_df,inter_se
+Evening compliance,at-risk window,week only,1938,189,-1.062,-1.449,-0.675,3.62e-7,0.1974,-5.381,122.57,75.7,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Momentary compliance,at-risk window,week only,1938,189,-0.045,-0.418,0.328,0.815,0.1903,-0.2346,122.46,50.3,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Any-prompt compliance,at-risk window,week only,1938,189,-0.713,-1.077,-0.349,2.17e-4,0.1857,-3.837,101.15,65.6,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Composite compliance,at-risk window,week only,1938,189,-0.567,-0.886,-0.248,6.67e-4,0.1627,-3.487,129.71,70.4,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Same-day conjunction,at-risk window,week only,1938,189,-0.346,-0.694,0.001,0.0526,0.1773,-1.954,149.64,72.5,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Evening compliance,last check-in,week only,2071,193,-0.904,-1.327,-0.48,4.92e-5,0.216,-4.184,146.82,68.4,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Momentary compliance,last check-in,week only,2071,193,0.087,-0.29,0.464,0.653,0.1924,0.4504,140.02,47.2,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Any-prompt compliance,last check-in,week only,2071,193,-0.522,-0.93,-0.113,0.0134,0.2082,-2.505,137.74,57.5,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Composite compliance,last check-in,week only,2071,193,-0.404,-0.744,-0.063,0.0215,0.1737,-2.324,152.25,61.1,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Same-day conjunction,last check-in,week only,2071,193,-0.238,-0.587,0.111,0.183,0.1781,-1.337,161.39,62.7,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Composite (fixed 7-day denom),"at-risk, denom 7",week only,1938,189,-0.848,-1.164,-0.532,6.04e-7,0.1612,-5.258,126.25,76.7,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Evening (fixed 7-day denom),"at-risk, denom 7",week only,1938,189,-1.345,-1.721,-0.969,1.47e-10,0.1918,-7.012,120.4,80.4,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Momentary (fixed 7-day denom),"at-risk, denom 7",week only,1938,189,-0.26,-0.621,0.1,0.159,0.1838,-1.417,133.43,59.3,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Any-prompt (fixed 7-day denom),"at-risk, denom 7",week only,1938,189,-1.201,-1.56,-0.841,2.3e-9,0.1833,-6.549,103.25,77.2,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Same-day conjunction (fixed 7-day denom),"at-risk, denom 7",week only,1938,189,-0.43,-0.768,-0.091,0.014,0.1728,-2.487,149.8,75.1,TRUE,FALSE,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA
+Evening compliance,at-risk window,week * group,1938,189,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,-8.09,-18.42,2.24,0.127,0.654,-0.232,1.541,0.151,-3.958,112.11,0.3919,-3.973,121.64,0.2257,1.447,114.39,0.4522
+Momentary compliance,at-risk window,week * group,1938,189,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,5.09,-6.25,16.43,0.38,0.923,0.073,1.772,0.0353,-1.953,114.64,0.3751,0.8763,124.25,0.2167,2.13,116.96,0.4332
+Any-prompt compliance,at-risk window,week * group,1938,189,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,-6.18,-15.94,3.57,0.216,0.923,0.096,1.749,0.0311,-3.86,92.166,0.3654,-2.32,100.51,0.2103,2.189,94.151,0.4216
+Composite compliance,at-risk window,week * group,1938,189,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,-1.42,-10.63,7.78,0.762,0.782,0.057,1.508,0.0366,-3.589,119.48,0.3207,-1.999,129.85,0.1846,2.114,121.95,0.3701
+Same-day conjunction,at-risk window,week * group,1938,189,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,2.97,-7.43,13.37,0.577,0.7,-0.093,1.494,0.0856,-2.471,139.15,0.3504,-0.8164,150.61,0.2024,1.731,141.91,0.4047

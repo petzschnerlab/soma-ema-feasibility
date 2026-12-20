@@ -1,0 +1,13 @@
+metric,tier,orig_n,orig_pct,ar_n,ar_pct
+Any-prompt compliance,High,69,32.2,99,46.3
+Any-prompt compliance,Moderate,69,32.2,97,45.3
+Any-prompt compliance,Low,76,35.5,18,8.4
+Composite compliance,High,20,9.3,27,12.6
+Composite compliance,Moderate,96,44.9,135,63.1
+Composite compliance,Low,98,45.8,52,24.3
+Evening,High,49,22.9,73,34.1
+Evening,Moderate,77,36,111,51.9
+Evening,Low,88,41.1,30,14
+Momentary,High,9,4.2,15,7
+Momentary,Moderate,75,35,88,41.1
+Momentary,Low,130,60.7,111,51.9

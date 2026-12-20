@@ -1,0 +1,18 @@
+Metric,Healthy (n = 41),Pain (n = 173),p
+**Engagement**,,,
+Total check-ins,118.0 (95.0–182.0),98.0 (27.0–197.0),0.219
+Active days,89.0 (62.0–107.0),65.0 (21.0–107.0),0.054
+"Temporal coverage, %",73.0 (50.8–87.7),53.3 (17.2–87.7),0.054
+Check-ins per active day,1.6 (1.3–1.8),1.7 (1.3–2.0),0.192
+"Inter-check-in interval, hours",17.1 (13.7–23.4),16.6 (10.4–23.3),0.298
+Composition: % evening,46.0 (35.6–57.7),40.0 (30.6–56.1),0.074
+Composition: % momentary,17.6 (5.4–37.8),26.1 (4.3–43.9),0.195
+Composition: % voluntary,27.0 (3.8–46.0),26.7 (9.2–45.6),0.407
+Engagement tier: High,20 (48.8%),64 (37.0%),0.029†
+Engagement tier: Moderate,16 (39.0%),53 (30.6%),
+Engagement tier: Low,5 (12.2%),56 (32.4%),
+**Compliance**,,,
+"Evening compliance, %",55.7 (30.3–75.4),33.6 (8.2–70.5),0.016
+"Momentary compliance, %",16.4 (0.8–41.0),13.9 (1.6–43.4),0.780
+"Any-prompt compliance, %",65.6 (36.9–85.2),44.3 (12.3–79.5),0.029
+"Composite compliance, %",37.7 (21.7–54.5),25.0 (7.0–54.1),0.083

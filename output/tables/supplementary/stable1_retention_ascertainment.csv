@@ -1,0 +1,12 @@
+quantity,value
+Observation window (days),122
+Disengagement gap required (days),14
+Latest ascertainable onset (study day),108
+Latest onset actually observed (study day),107
+Events with onset in days 1-28,55
+Events with onset in days 29-56,17
+Events with onset in days 57-84,20
+Events with onset in days 85-108,16
+Events with onset after day 108 (structurally impossible),0
+Participants censored at window end,106
+Disengaged participants who later re-engaged,16

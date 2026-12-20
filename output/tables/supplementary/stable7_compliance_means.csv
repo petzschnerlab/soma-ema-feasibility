@@ -1,0 +1,6 @@
+Metric,Numerator / denominator,"All (122 d), mean (SD)","All (at-risk), mean (SD)","Healthy (at-risk), mean (SD)","Pain (at-risk), mean (SD)",p
+Evening compliance,D_evening / N,42.1 (32.2),56.7 (27.9),59.4 (27.7),56.0 (28.0),0.488
+Momentary compliance,D_momentary / N,24.6 (26.2),29.4 (27.6),26.7 (24.9),30.1 (28.3),0.658
+Any-prompt compliance,D_either / N,48.8 (34.2),65.7 (27.0),67.7 (26.6),65.2 (27.2),0.611
+Composite compliance,(D_evening + D_momentary) / (2N),33.4 (26.8),43.1 (23.1),43.1 (20.7),43.1 (23.7),0.804
+Same-day conjunction,D_both / N,17.9 (22.9),20.5 (23.8),18.4 (20.5),20.9 (24.6),0.997

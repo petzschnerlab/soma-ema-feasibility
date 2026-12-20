@@ -1,0 +1,66 @@
+cff-version: 1.2.0
+title: "SOMA EMA Feasibility Study: Reproduction Code and Data"
+message: "If you use this software or data, please cite the associated publication."
+type: dataset
+authors:
+  - family-names: Gunsilius
+    given-names: Chloe Z.
+  - family-names: Pei
+    given-names: Pangzhongyuan
+  - family-names: Carayannopoulos
+    given-names: Alexios
+  - family-names: Petzschner
+    given-names: Frederike H.
+    affiliation: "Brown University"
+repository-code: "https://github.com/petzschnerlab/soma-ema-feasibility"
+url: "https://github.com/petzschnerlab/soma-ema-feasibility"
+abstract: >-
+  Anonymized data and analysis code reproducing every figure and table in the
+  manuscript "Daily digital symptom monitoring can be sustained over months
+  but requires attention to early retention",
+  including the Supplementary Information. The release records when each of
+  214 participants checked in over a 122-day window, how long each check-in
+  took, and baseline characteristics; per-check-in symptom ratings are not
+  included. See data/README.md for the column definitions.
+keywords:
+  - ecological momentary assessment
+  - EMA
+  - pain monitoring
+  - digital health
+  - mHealth
+  - feasibility study
+  - smartphone app
+  - retention
+  - compliance
+license:
+  - MIT
+  - CC-BY-NC-4.0
+version: "1.0.0"
+date-released: "2026-12-19"
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Gunsilius
+      given-names: Chloe Z.
+    - family-names: Pei
+      given-names: Pangzhongyuan
+    - family-names: Carayannopoulos
+      given-names: Alexios
+    - family-names: Petzschner
+      given-names: Frederike H.
+  title: "Daily digital symptom monitoring can be sustained over months but requires attention to early retention"
+  year: 2026
+  # The paper is under review; there is no journal or journal DOI yet. Update
+  # both on acceptance. Until then the citable version is the preprint below.
+  journal: "REPLACE-ON-ACCEPTANCE"
+  doi: "REPLACE-ON-ACCEPTANCE"
+identifiers:
+  - type: doi
+    value: "10.64898/2026.06.08.26355180"
+    description: "Preprint of the associated manuscript, posted as: Daily symptom monitoring is sustainable over months: retention, not compliance, is the primary barrier to long-duration symptom tracking"
+  - type: doi
+    value: "10.5281/zenodo.25438102"
+    description: "Open data record (Zenodo)"
+  - type: doi
+    value: "10.5281/zenodo.25439207"
+    description: "Restricted baseline data record (Zenodo), access on request"

@@ -1,0 +1,10 @@
+predictor,label,VIF,tolerance
+pcs,Pain Catast. (PCS),2.2,0.455
+phq8,Depression (PHQ-8),1.9,0.526
+week1_days_active,W1 Days Active,1.8,0.554
+edu_graduate,Edu (Graduate+),1.79,0.559
+edu_assoc_bach,Edu (Assoc/Bach),1.77,0.564
+week1_n_checkins,W1 Check-ins,1.77,0.565
+pain_intensity,Pain Intensity,1.58,0.631
+age,Age,1.13,0.881
+sex_male,Sex (Male),1.06,0.945

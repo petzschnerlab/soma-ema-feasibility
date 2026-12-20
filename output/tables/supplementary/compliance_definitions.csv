@@ -1,0 +1,6 @@
+Metric,Numerator / denominator,"Full window, median (IQR)","Full window, mean","At-risk, median (IQR)","At-risk, mean",High (>=75%),Moderate (25-74%),Low (<25%)
+Evening compliance,D_evening / N,41.0 (10.0–71.9),42.1,58.9 (34.8–80.3),56.7,49 (22.9%),77 (36.0%),88 (41.1%)
+Momentary compliance,D_momentary / N,14.8 (1.6–42.4),24.6,21.7 (1.6–53.4),29.4,9 (4.2%),75 (35.0%),130 (60.7%)
+Any-prompt compliance,D_either / N,50.0 (15.0–82.0),48.8,71.2 (46.0–88.4),65.7,69 (32.2%),69 (32.2%),76 (35.5%)
+Composite compliance,(D_evening + D_momentary) / (2N),30.5 (8.2–54.4),33.4,42.4 (25.6–58.5),43.1,20 (9.3%),96 (44.9%),98 (45.8%)
+Same-day conjunction,D_both / N,7.0 (0.0–28.1),17.9,11.1 (0.0–34.2),20.5,5 (2.3%),55 (25.7%),154 (72.0%)

@@ -1,0 +1,80 @@
+# R project files
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Internal data export scripts. They read the internal analysis pipeline and
+# the real user_ids; they BUILD the published tables in data/ rather than being
+# needed to reproduce anything from them.
+R/export_public_data.R
+R/export_paradata.R
+
+# Output directories - tracked for reproducibility
+# output/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+
+# R package build artifacts
+*.tar.gz
+*.Rcheck/
+
+# Byte-compiled files
+*.pyc
+__pycache__/
+Icon
+Icon\r
+Icon
+
+# Reviewer-response-only outputs. These support the point-by-point response,
+# not the manuscript. The folder also holds paradata.csv, the internal
+# extraction keyed to real user_ids, from which R/export_paradata.R builds the
+# anonymised data/p1_paradata.csv that IS published.
+#
+# Supplementary Figure 5 and Supplementary Results 5 used to live here and were
+# the one manuscript item a public clone could not rebuild. They are now
+# produced by R/19_checkin_duration.R from public data and written to
+# output/figures/ and output/tables/supplementary/ like every other output.
+output/figures/reviewer/
+
+# Untracked working area (see wip/README.md)
+wip/
+
+# Date-shifting script: holds the real-to-shifted mapping logic.
+R/shift_dates.R
+R/export_momentary_availability.R
+
+# ── Restricted data ────────────────────────────────────────────────────────
+# p1_baseline.csv holds age, sex, education and the T0 questionnaire scores.
+# It is distributed as a separate Zenodo record with access on request and must
+# never enter this repository. The folder's own README is tracked so that the
+# conditions of use travel with the code.
+data/restricted/*
+!data/restricted/README_restricted.md
+
+# Derived from the restricted baseline file: 192 participant-level rows of age,
+# sex, education and questionnaire scores. R/05 writes it so R/20 can report the
+# univariate prediction tests on exactly the modelling sample; publishing it
+# would release the restricted data through the back door.
+output/tables/supplementary/prediction_modelling_sample.csv

@@ -1,0 +1,50 @@
+Characteristic,Overall (N=214),Healthy (n=41),Pain (n=173),p-value
+Demographics,,,,
+"Age, years",45.6 (16.5),44.3 (19.0),45.9 (15.9),0.543
+Sex at birth,,,,0.653
+  Female,176 (82.2),33 (80.5),143 (82.7),
+  Male,37 (17.3),8 (19.5),29 (16.8),
+Gender,,,,0.862
+  Woman,160 (74.8),31 (75.6),129 (74.6),
+  Man,39 (18.2),8 (19.5),31 (17.9),
+  Non-binary/Other,15 (7.0),2 (4.9),13 (7.5),
+Race,,,,0.038
+  White,164 (76.6),33 (80.5),131 (75.7),
+  Black,27 (12.6),1 (2.4),26 (15.0),
+  Asian,7 (3.3),3 (7.3),4 (2.3),
+  Other/Multiple,16 (7.5),4 (9.8),12 (6.9),
+Ethnicity,,,,0.772
+  Not Hispanic,194 (90.7),38 (92.7),156 (90.2),
+  Hispanic,20 (9.3),3 (7.3),17 (9.8),
+Education,,,,0.090
+  ≤ High School,54 (25.2),5 (12.2),49 (28.3),
+  Associate/Bachelor,91 (42.5),21 (51.2),70 (40.5),
+  Graduate+,69 (32.2),15 (36.6),54 (31.2),
+Marital status,,,,0.924
+  Single,62 (29.0),13 (31.7),49 (28.3),
+  Married/Partnered,51 (23.8),9 (22.0),42 (24.3),
+  Divorced/Widowed,101 (47.2),19 (46.3),82 (47.4),
+Household income,,,,0.698
+"  < $35,000",50 (23.4),8 (19.5),42 (24.3),
+"  $35,000 - $74,999",62 (29.0),14 (34.1),48 (27.7),
+"  $75,000 - $149,999",72 (33.6),12 (29.3),60 (34.7),
+"  ≥ $150,000",30 (14.0),7 (17.1),23 (13.3),
+Pain Characteristics,,,,
+Regular pain duration,,,,< .001
+  No,49 (22.9),41 (100.0),8 (4.6),
+  < 3 months,7 (3.3),0 (0.0),7 (4.0),
+  3 - 6 months,13 (6.1),0 (0.0),13 (7.5),
+  > 6 months,145 (67.8),0 (0.0),145 (83.8),
+Irregular pain duration,,,,< .001
+  No,59 (27.6),38 (92.7),21 (12.1),
+  < 3 months,17 (7.9),3 (7.3),14 (8.1),
+  3 - 6 months,21 (9.8),0 (0.0),21 (12.1),
+  > 6 months,117 (54.7),0 (0.0),117 (67.6),
+Pain intensity (0-10),5.2 (2.8),0.3 (0.5),6.3 (1.7),< .001
+Pain interference (0-10),5.0 (3.1),0.1 (0.4),6.2 (2.3),< .001
+Pain distress (0-10),5.6 (3.2),0.2 (0.4),6.9 (2.1),< .001
+Psychological Measures,,,,
+PHQ-8 (depression),8.4 (6.1),3.1 (3.3),9.7 (6.0),< .001
+GAD-7 (anxiety),6.9 (5.7),3.5 (4.6),7.7 (5.6),< .001
+PCS (catastrophizing),19.5 (13.3),8.3 (9.7),22.1 (12.7),< .001
+Note. Sex at birth n = 213; 1 participant preferred not to answer. Age n = 213; 1 participant has no recorded value. All other variables are complete for N = 214. Models using sex as a predictor exclude the participant with undisclosed sex.,NA,NA,NA,NA

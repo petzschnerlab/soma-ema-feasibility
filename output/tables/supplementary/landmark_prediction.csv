@@ -1,0 +1,10 @@
+outcome,feature_set,n,n_events,n_train,n_test,cv_auc,test_auc,ci_low,ci_high,ci_includes_chance
+any gap in window,Baseline + week-1 (days 1-7),192,87,153,39,0.667,0.706,0.527,0.871,FALSE
+any gap in window,Baseline + days 1-14,192,87,153,39,0.726,0.646,0.457,0.812,TRUE
+any gap in window,Baseline only,192,87,153,39,0.625,0.616,0.431,0.791,TRUE
+onset > day 14 (concurrent coded 0),Baseline + week-1 (days 1-7),192,71,152,40,0.625,0.389,0.212,0.581,TRUE
+onset > day 14 (concurrent coded 0),Baseline + days 1-14,192,71,152,40,0.6,0.392,0.209,0.581,TRUE
+onset > day 14 (concurrent coded 0),Baseline only,192,71,152,40,0.586,0.408,0.226,0.59,TRUE
+onset > day 14 (concurrent excluded),Baseline + week-1 (days 1-7),176,71,140,36,0.686,0.406,0.22,0.614,TRUE
+onset > day 14 (concurrent excluded),Baseline + days 1-14,176,71,140,36,0.696,0.517,0.319,0.721,TRUE
+onset > day 14 (concurrent excluded),Baseline only,176,71,140,36,0.575,0.635,0.454,0.812,TRUE

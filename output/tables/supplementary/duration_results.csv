@@ -1,0 +1,39 @@
+quantity,value,detail
+responses covered,26898,of 26898 in-window
+coverage pct,100.0%,
+participants covered,214,of 214
+coverage selection,not applicable,all participants covered
+"excluded negative, all types",3,
+"excluded over 1h, all types",107,
+"excluded negative, evening",1,the duration analysis uses evening check-ins only
+"excluded over 1h, evening",57,the duration analysis uses evening check-ins only
+"median duration, evening",117.9,seconds
+"median duration, quick",40.6,seconds
+"median duration, random",37.5,seconds
+evening check-ins analysed,10972,
+evening participants,208,
+"trend, all weeks",-2.53%/week,"p=2.05e-28, n=208 participants"
+"trend, weeks 1-8",-4.31%/week,"p=1.82e-22, n=208 participants"
+"trend, weeks 9-17",-1.53%/week,"p=9.81e-05, n=151 participants"
+AIC linear,12784.4,
+AIC log(week),12642.8,
+quadratic term,+0.00181,p=9.99e-20
+median duration week 1,162.6,seconds
+median duration week 17,97.9,seconds
+25th pct week 17,70.3,seconds
+"trend, present >=8 of 17 weeks",-2.49%/week,"p=6.52e-28, n=144 participants"
+"trend, present >=12 of 17 weeks",-2.33%/week,"p=2.26e-24, n=120 participants"
+"trend, present >=16 of 17 weeks",-2.20%/week,"p=3.04e-16, n=87 participants"
+Mundlak within-person,-2.53%/week,p=4.42e-28
+Mundlak between-person,-0.13%/week,p=0.905
+"balanced >=16wk, weeks 1-8",-4.13%/week,"p=2.65e-13, n=87 participants"
+"balanced >=16wk, weeks 9-17",-1.30%/week,"p=0.00177, n=87 participants"
+balanced median week 1,168,seconds
+balanced median week 17,98,seconds
+evening check-ins under 10s,0,across all 17 weeks
+fastest 1 pct,37.8,seconds
+single fastest check-in,17.6,seconds
+"median duration, pain = 0",80.3,seconds
+"median duration, pain > 0",129.9,seconds
+effect of pain>0 on duration,+50.2%,"mixed model, p=2.96e-73"
+trend adjusted for branching,-2.40%/week,p=1.87e-26

@@ -1,0 +1,10 @@
+Predictor,Selection frequency (%),Median coefficient,Coefficient IQR,Mean coefficient,SD,Direction,VIF
+Week-1 Days Active,100,-0.456,-0.673 to -0.317,-0.502,0.269,Protective (Retained),1.80
+Pain Catastrophizing,96,+0.167,+0.088 to +0.236,+0.166,0.101,Risk (Dropout),2.20
+Age,82,-0.173,-0.309 to -0.039,-0.188,0.157,Protective (Retained),1.13
+Pain Intensity,77,+0.118,+0.016 to +0.221,+0.139,0.126,Risk (Dropout),1.58
+Education (Assoc/Bach),44,+0.000,+0.000 to +0.095,+0.063,0.109,Near Zero,1.77
+Education (Graduate+),38,+0.000,-0.022 to +0.000,-0.014,0.050,Near Zero,1.79
+Sex (Male),36,+0.000,-0.057 to +0.000,-0.047,0.087,Near Zero,1.06
+Week-1 Check-ins,31,+0.000,+0.000 to +0.000,+0.019,0.071,Near Zero,1.77
+Depression (PHQ-8),23,+0.000,+0.000 to +0.000,-0.029,0.072,Near Zero,1.90

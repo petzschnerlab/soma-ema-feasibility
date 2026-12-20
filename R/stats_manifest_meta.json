@@ -1,0 +1,65 @@
+{
+  "n_tests": 158,
+  "n_requiring_restricted": 18,
+  "n_from_open_data_only": 140,
+  "restricted_file_present": true,
+  "data_files": [
+    {
+      "file": "p1_participants.csv",
+      "bytes": 9064
+    },
+    {
+      "file": "p1_responses.csv",
+      "bytes": 905257
+    },
+    {
+      "file": "p1_paradata.csv",
+      "bytes": 1731040
+    },
+    {
+      "file": "p1_table1_counts.csv",
+      "bytes": 803
+    },
+    {
+      "file": "p1_pain_by_type.csv",
+      "bytes": 11115
+    },
+    {
+      "file": "p1_pain_bins.csv",
+      "bytes": 7260
+    },
+    {
+      "file": "p1_momentary_availability.csv",
+      "bytes": 40628
+    },
+    {
+      "file": "p1_consort.csv",
+      "bytes": 736
+    }
+  ],
+  "monte_carlo_B": 10000,
+  "monte_carlo_seed": 42,
+  "r_version": "R version 4.6.0 (2026-04-24)",
+  "packages": [
+    {
+      "package": "lme4",
+      "version": "2.0.1"
+    },
+    {
+      "package": "lmerTest",
+      "version": "3.2.1"
+    },
+    {
+      "package": "survival",
+      "version": "3.8.6"
+    },
+    {
+      "package": "effectsize",
+      "version": "1.0.3"
+    },
+    {
+      "package": "dplyr",
+      "version": "1.2.1"
+    }
+  ]
+}
